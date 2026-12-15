@@ -365,5 +365,5 @@ not use this application as the sole basis for security decisions.
 
 **Your Name**
 
--   GitHub: `https://github.com/<your-username>`
--   Project: `https://github.com/<your-username>/<your-repository>`
+-   GitHub: `https://github.com/Ramasai88
+-   Project: `https://github.com/Ramasai88/Email-Spam-Detection
