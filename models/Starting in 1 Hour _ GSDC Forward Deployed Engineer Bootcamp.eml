@@ -1,0 +1,195 @@
+Delivered-To: sai2015235@gmail.com
+Received: by 2002:a05:7108:a127:b0:63b:72fa:610 with SMTP id gz39csp2610003gdb;
+        Mon, 23 Nov 2026 04:31:59 -0800 (PST)
+X-Received: by 2002:a05:6a20:6a1b:b0:3f8:2d33:217a with SMTP id adf61e73a8af0-4014e35c5bbmr11706546637.59.1795437118956;
+        Mon, 23 Nov 2026 04:31:58 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1795437118; cv=none;
+        d=google.com; s=arc-20260327;
+        b=jKrS+DHc9Ke7Ni8Nw7761045wpSdYKGolWOTXZ14PycXAy4f09QS8//GBveJ5F0JCc
+         HIpWalGrzLXDLck7sREhTP8UcCe3h8cwF/IMpa9KwChgbsXa6dFRapjfW8McJD8aswDC
+         mIs4omxUVqINXhWzg2llgTy9WffMf2Tdfn10LkA2Ukpju2Cc/lGn87wIyWwjxvDNT+zy
+         WevqHHhPWB6zJ/zaa6Xd8HZPP0WQb1cLXsBk0hg7JYh8LQP2HOTwTd57zwn+k1SikjNO
+         t7Bf4tLPI1MlF4WsYKBhwSJ0SsLMEv9mMY+l2LyPAUkJ27/zqEOVSkJYSLEim5CiA8Q0
+         Yqwg==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=feedback-id:date:message-id:content-transfer-encoding:mime-version
+         :subject:to:reply-to:from:dkim-signature:dkim-signature;
+        bh=8UrP6z7dZhHQeRzQaQAQJ/NHzMToyN6wt7eS/iy3WX4=;
+        fh=69W51FkAmArR9eQ6yUe5vASrWb61Sv4E7sYQSHiz7NE=;
+        b=X8+SaQrUYivWR81vuaVCWW3yRBks+v4VFJCIivj+YvFh8nqxD0ET6NvM0b05238vH1
+         zOad05qj9nl1nieQUSR+aCPwpcfRH08YpvQGYieHijTGEaDZnvIxeq5NZ71aAu4thYLA
+         PVjjY/ZSRpUj13UwjWnOUzBkEutlo0h3xGheeMo5BHwNpza6oS+DcgOq4xVufsf4gqI5
+         lFcCW27GqtNdcANFmPCZOltOb8bqcjrpCkfrelIKwQTRTTUCTbccPw8yYsrr1UY3bGpC
+         VV0zt4PEHmW2IIyd/VQvpGx9hZwV4ieIudQ4g3x081kwnlClMSr+ylSPMElbRHfTJumo
+         Plfg==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@gsdcouncil.org header.s=ilbheqk6xdvvxakd4hh3a5klsws44msw header.b=InIcxqq7;
+       dkim=pass header.i=@amazonses.com header.s=rlntogby6xsxlfnvyxwnvvhttakdsqto header.b=0szzDvhy;
+       spf=pass (google.com: domain of 010901a208644376-76acdab4-5d5b-4f52-9d47-4d2de34d8263-000000@ses.gsdcouncil.org designates 76.223.180.28 as permitted sender) smtp.mailfrom=010901a208644376-76acdab4-5d5b-4f52-9d47-4d2de34d8263-000000@ses.gsdcouncil.org;
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=gsdcouncil.org
+Return-Path: <010901a208644376-76acdab4-5d5b-4f52-9d47-4d2de34d8263-000000@ses.gsdcouncil.org>
+Received: from c180-28.smtp-out.ap-south-1.amazonses.com (c180-28.smtp-out.ap-south-1.amazonses.com. [76.223.180.28])
+        by mx.google.com with ESMTPS id d2e1a72fcca58-8c873830b4asi23251057b3a.124.2026.11.23.04.31.58
+        for <sai2015235@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Mon, 23 Nov 2026 04:31:58 -0800 (PST)
+Received-SPF: pass (google.com: domain of 010901a208644376-76acdab4-5d5b-4f52-9d47-4d2de34d8263-000000@ses.gsdcouncil.org designates 76.223.180.28 as permitted sender) client-ip=76.223.180.28;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@gsdcouncil.org header.s=ilbheqk6xdvvxakd4hh3a5klsws44msw header.b=InIcxqq7;
+       dkim=pass header.i=@amazonses.com header.s=rlntogby6xsxlfnvyxwnvvhttakdsqto header.b=0szzDvhy;
+       spf=pass (google.com: domain of 010901a208644376-76acdab4-5d5b-4f52-9d47-4d2de34d8263-000000@ses.gsdcouncil.org designates 76.223.180.28 as permitted sender) smtp.mailfrom=010901a208644376-76acdab4-5d5b-4f52-9d47-4d2de34d8263-000000@ses.gsdcouncil.org;
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=gsdcouncil.org
+DKIM-Signature: v=1; a=rsa-sha256; q=dns/txt; c=relaxed/simple;
+	s=ilbheqk6xdvvxakd4hh3a5klsws44msw; d=gsdcouncil.org; t=1795437118;
+	h=From:Reply-To:To:Subject:MIME-Version:Content-Type:Content-Transfer-Encoding:Message-ID:Date;
+	bh=C1JxSPQV0S2NaKnTlWlsdGtrvy3cWXUNZcsLFvTLu5s=;
+	b=InIcxqq7XiMPYoRNkxw4TsVuDK8tClBtJQDCr8WueUuKUENbsw74yHr1GY2YKaWx
+	GYrZXLNYUDc3L392nEHuniEG/Dz1SAZYS78ABIGu+5b1KgubOMBZreRV9HepeEiky1i
+	47GSi/T1xrthizhEwwkNIB6sWW8vtgnQrosXzYC8=
+DKIM-Signature: v=1; a=rsa-sha256; q=dns/txt; c=relaxed/simple;
+	s=rlntogby6xsxlfnvyxwnvvhttakdsqto; d=amazonses.com; t=1795437118;
+	h=From:Reply-To:To:Subject:MIME-Version:Content-Type:Content-Transfer-Encoding:Message-ID:Date:Feedback-ID;
+	bh=C1JxSPQV0S2NaKnTlWlsdGtrvy3cWXUNZcsLFvTLu5s=;
+	b=0szzDvhyfS4ELFPnSpjIlupbuwPcsYs+b7moSsWtaASelnSLL8zAvSnMVQ8MNyW9
+	QtshKOOlUqXDcmh+kNrallTOmK6fp3IE4XL7ugDHBMLZZL+fybbxT5Rl2nxF4Aj3iCE
+	33OXFEwI62V8lCBCXDP7SAiNbh+4ORgBYhmR0jYs=
+From: Olivia Gardner <olivia.gardner@gsdcouncil.org>
+Reply-To: olivia.gardner@gsdcouncil.org
+To: sai2015235@gmail.com
+Subject: Starting in 1 Hour | GSDC Forward Deployed Engineer Bootcamp
+MIME-Version: 1.0
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: 7bit
+Message-ID: <010901a208644376-76acdab4-5d5b-4f52-9d47-4d2de34d8263-000000@ap-south-1.amazonses.com>
+Date: Mon, 23 Nov 2026 12:31:58 +0000
+Feedback-ID: ::1.ap-south-1.y1M2vd/h9W2TWuOgKeVd0RRVvxUdBMzZ+UiqJQ+MXgY=:AmazonSES
+X-SES-Outgoing: 2026.11.23-76.223.180.28
+
+<meta charset="utf-8" />
+<table border="0" cellpadding="0" cellspacing="0" class="template-body" style="min-width:100%;text-align:center;" width="100%">
+	<tbody>
+		<tr>
+			<td class="preheader-container">
+			<div>
+			<div id="preheader" style="color:transparent;display:none;font-size:1px;line-height:1px;max-height:0px;max-width:0px;opacity:0;overflow:hidden;"><span data-entity-ref="preheader">Your seat for the FDE Bootcamp is confirmed.</span></div>
+			</div>
+			</td>
+		</tr>
+		<tr>
+			<td align="center" class="template-shell-container">
+			<div class="bgcolor" style="background:#e1e1e1;">
+			<table bgcolor="#e1e1e1" border="0" cellpadding="0" cellspacing="0" class="bgimage" style="background:#e1e1e1;" width="100%">
+				<tbody>
+					<tr>
+						<td align="center">
+						<table align="center" border="0" cellpadding="0" cellspacing="0" class="main-width" style="width:590px;" width="590">
+							<tbody>
+								<tr>
+									<td align="center" class="layout" style="padding:15px 5px;" valign="top">
+									<table align="center" border="0" cellpadding="0" cellspacing="0" width="100%">
+										<tbody>
+											<tr>
+												<td align="center" class="layout-container-border" style="padding:0px;" valign="top">
+												<table align="center" bgcolor="#ffffff" border="0" cellpadding="0" cellspacing="0" style="background:#ffffff;border-radius:12px;" width="100%">
+													<tbody>
+														<tr>
+															<td align="center" class="layout-container" style="padding:12px 0px;" valign="top">
+															<table border="0" cellpadding="0" cellspacing="0" class="galileo-ap-layout-editor" style="min-width:100%;" width="100%">
+																<tbody>
+																	<tr>
+																		<td align="left" class="logo editor-col OneColumnMobile" valign="top" width="100%">
+																		<div class="gl-contains-image">
+																		<table border="0" cellpadding="0" cellspacing="0" class="editor-image logo-container editor-image-vspace-on" style="width:100%;" width="100%">
+																			<tbody>
+																				<tr>
+																					<td align="center" style="padding-bottom:10px;padding-top:10px;" valign="top">
+																					<div class="publish-container"><img alt="" border="0" height="77" hspace="0" src="https://www.gsdcouncil.org/resources/images/logo/logo2.png" vspace="0" width="237" /></div>
+																					</td>
+																				</tr>
+																				<tr>
+																					<td align="left" style="padding:10px 21px;" valign="top" width="100%">
+																					<p><span style="font-size:16px;"><span style="font-family:Times New Roman,Times,serif;"><strong>Hi Kamisetty Rama Sai Hanumanthu,</strong></span></span></p>
+
+																					<p><span style="font-size:16px;"><span style="font-family:Times New Roman,Times,serif;">Just <strong>1 hour to go!</strong></span></span></p>
+
+																					<p><span style="font-size:16px;"><span style="font-family:Times New Roman,Times,serif;">The <strong>GSDC Forward Deployed Engineer (FDE) Bootcamp</strong> is starting soon. Join us for a practical learning experience focused on building AI agents, solving real-world business challenges, and implementing AI solutions in enterprise environments.</span></span></p>
+
+																					<p><span style="font-size:16px;"><span style="font-family:Times New Roman,Times,serif;">Explore how Forward Deployed Engineers bridge the gap between AI engineering and business needs by transforming technical capabilities into practical, scalable solutions.</span></span></p>
+
+																					<p><span style="font-size:16px;"><span style="font-family:Times New Roman,Times,serif;"><strong>SESSION DETAILS</strong></span></span></p>
+
+																					<p><span style="font-size:16px;"><span style="font-family:Times New Roman,Times,serif;"><strong>Date:</strong> 23 November 2026<br />
+																					<strong>Time:</strong> 7:00 PM IST | 9:30 PM SGT | 8:30 AM EST | 5:30 AM PST | 1:30 PM GMT</span></span></p>
+
+																					<p><span style="font-size:16px;"><span style="font-family:Times New Roman,Times,serif;"><strong>Your Zoom joining link</strong> has been sent to your registered email.</span></span></p>
+
+																					<p><span style="font-size:16px;"><span style="font-family:Times New Roman,Times,serif;">(<strong>Subject: Forward Deployed Engineer Bootcamp 2026 Confirmation</strong>)</span></span></p>
+
+																					<p><span style="font-size:16px;"><span style="font-family:Times New Roman,Times,serif;">Didn't receive it? Register again for instant access:</span></span></p>
+
+																					<p><span style="font-size:16px;"><span style="font-family:Times New Roman,Times,serif;"><a data-rich-text-autolink="" href="https://us06web.zoom.us/webinar/register/WN_36yzYbDOSmGKFmHMMJcEag#/registration">https://us06web.zoom.us/webinar/register/WN_36yzYbDOSmGKFmHMMJcEag#/registration</a></span></span></p>
+
+																					<p><span style="font-size:16px;"><span style="font-family:Times New Roman,Times,serif;"><strong>What You'll Explore During the Bootcamp:</strong></span></span></p>
+
+																					<ul>
+																						<li>
+																						<p><span style="font-size:16px;"><span style="font-family:Times New Roman,Times,serif;"><strong>AI Agent Development:</strong> Understand how to build functional AI agents using tools, APIs, retrieval, evaluations, and guardrails.</span></span></p>
+																						</li>
+																						<li>
+																						<p><span style="font-size:16px;"><span style="font-family:Times New Roman,Times,serif;"><strong>Business Problem-Solving:</strong> Learn how to identify customer challenges and translate business requirements into technical solutions.</span></span></p>
+																						</li>
+																						<li>
+																						<p><span style="font-size:16px;"><span style="font-family:Times New Roman,Times,serif;"><strong>Enterprise AI Integration:</strong> Explore how AI solutions can be integrated into existing business workflows and enterprise environments.</span></span></p>
+																						</li>
+																						<li>
+																						<p><span style="font-size:16px;"><span style="font-family:Times New Roman,Times,serif;"><strong>Security & Deployment:</strong> Understand secure integrations, enterprise deployment strategies, and security reviews.</span></span></p>
+																						</li>
+																						<li>
+																						<p><span style="font-size:16px;"><span style="font-family:Times New Roman,Times,serif;"><strong>Practical Career Outcomes:</strong> Develop a 30-day action plan and a portfolio-ready project to demonstrate your Forward Deployed Engineering skills.</span></span></p>
+																						</li>
+																					</ul>
+
+																					<p><span style="font-size:16px;"><span style="font-family:Times New Roman,Times,serif;">Connect AI engineering concepts with real-world implementation and gain a better understanding of how Forward Deployed Engineers deliver AI solutions that create measurable business value.</span></span></p>
+
+																					<p><span style="font-size:16px;"><span style="font-family:Times New Roman,Times,serif;"><strong>We look forward to having you join us in an hour!</strong></span></span></p>
+
+																					<p><span style="font-size:16px;"><span style="font-family:Times New Roman,Times,serif;"><strong>Thanks</strong><br />
+																					<strong>Olivia Gardner</strong></span></span></p>
+
+																					<p><span style="font-family: &quot;Times New Roman&quot;, Times, serif; font-size: 16px;"><strong>Global Skill Development Council</strong></span></p>
+
+																					<p><span style="font-family: &quot;Times New Roman&quot;, Times, serif; font-size: 16px;"><i>Singapore | USA | Switzerland</i></span><br />
+																					<a href="https://wa.me/12513331717"><span style="font-family: &quot;Times New Roman&quot;, Times, serif; font-size: 16px;"><strong>Contact us on WhatsApp - </strong>https://wa.me/12513331717</span></a><br />
+																					<a href="mailto:olivia.gardner@gsdcouncil.org"><span style="font-family: &quot;Times New Roman&quot;, Times, serif; font-size: 16px;"><strong>Mail me @ - </strong>olivia.gardner@gsdcouncil.org</span></a></p>
+																					</td>
+																				</tr>
+																			</tbody>
+																		</table>
+																		</div>
+																		</td>
+																	</tr>
+																</tbody>
+															</table>
+															</td>
+														</tr>
+													</tbody>
+												</table>
+												</td>
+											</tr>
+										</tbody>
+									</table>
+									</td>
+								</tr>
+							</tbody>
+						</table>
+						</td>
+					</tr>
+				</tbody>
+			</table>
+			</div>
+			</td>
+		</tr>
+	</tbody>
+</table>
+<div>To stop receiving these emails please click <a href=https://gsdc.icampaign.cloud/service/campaign/email/Unsubscribed/6abd04e4126c1009a34bcbbe/6b03d5df8ee78a012b80fd08/6b0400168ee78a012b8119da/e98a9e9a-41c0-47b6-9b30-ee051fdc5ce2>here</a> to unsubscribe.</div><br><div><img id='smartResponderImgId' style='display:none' height='0px' width='0px' alt='' src='https://gsdc.icampaign.cloud/service/campaign/email/Read/6abd04e4126c1009a34bcbbe/6b03d5df8ee78a012b80fd08/6b0400168ee78a012b8119da/e98a9e9a-41c0-47b6-9b30-ee051fdc5ce2'/>
